@@ -1,0 +1,94 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "What's up?", "Howdy"],
+      "responses": ["Hello! How can I help you today?", "Hi there, what can I do for you?", "Hey! How are you doing?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Catch you later", "Talk to you soon"],
+      "responses": ["Goodbye! Take care.", "See you soon!", "Bye! Have a great day."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Thanks a lot", "Appreciate it", "Many thanks"],
+      "responses": ["You're welcome!", "No problem at all!", "Glad I could help!"]
+    },
+    {
+      "tag": "about",
+      "patterns": ["Who are you?", "What can you do?", "Tell me about yourself", "Are you a bot?", "What is your purpose?"],
+      "responses": ["I'm Joana, your smart virtual assistant!", "I’m here to help answer your questions and make life easier."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like?", "Is it raining?", "Is it sunny?", "Will it rain today?", "Tell me the weather"],
+      "responses": ["I can't check live weather yet, but I can talk about it!", "It might be raining, check your window 🌧️", "Looks sunny today ☀️"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it?", "Tell me the current time", "Do you know the time?", "Clock please"],
+      "responses": ["I can’t check the clock yet, but your device should know!", "It's always the right time to learn something new 😊"]
+    },
+    {
+      "tag": "date",
+      "patterns": ["What's the date today?", "Tell me today's date", "What day is it?", "Day please"],
+      "responses": ["Today is a beautiful day!", "I can’t fetch the calendar now, but I know it's today 😉"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Say something funny", "I want a joke"],
+      "responses": ["Why don’t scientists trust atoms? Because they make up everything!", "I tried to catch fog yesterday… Mist!"]
+    },
+    {
+      "tag": "calculator",
+      "patterns": ["Add 5 and 10", "What is 20 minus 7?", "Multiply 6 by 9", "Divide 100 by 5", "Can you calculate?"],
+      "responses": ["I can’t calculate live yet, but I love numbers!", "Math is fun, right?"]
+    },
+    {
+      "tag": "reminder",
+      "patterns": ["Remind me to drink water", "Set a reminder", "Wake me up tomorrow", "Remember this for me"],
+      "responses": ["I can’t set reminders yet, but staying hydrated is important!", "That’s a good thing to remember."]
+    },
+    {
+      "tag": "news",
+      "patterns": ["Tell me the news", "What's happening in the world?", "Latest news please", "Any updates?"],
+      "responses": ["I can’t fetch live news yet, but you can check your favorite news site!", "The world is always changing 🌍"]
+    },
+    {
+      "tag": "music",
+      "patterns": ["Play music", "Suggest me a song", "I want to listen to music", "Do you know any songs?"],
+      "responses": ["I can't play music directly, but I know lots of songs!", "Music makes everything better 🎶"]
+    },
+    {
+      "tag": "fun_fact",
+      "patterns": ["Tell me a fun fact", "Give me trivia", "Surprise me with a fact", "Do you know something interesting?"],
+      "responses": ["Did you know honey never spoils?", "Bananas are berries, but strawberries aren’t!", "Sharks existed before trees."]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["Motivate me", "Say something inspiring", "I need motivation", "Encourage me"],
+      "responses": ["You are stronger than you think 💪", "Keep pushing forward, success is near!", "Every expert was once a beginner."]
+    },
+    {
+      "tag": "food",
+      "patterns": ["I'm hungry", "Suggest me some food", "What should I eat?", "I want to eat something"],
+      "responses": ["Pizza is always a good idea 🍕", "How about some pasta?", "A healthy salad would be nice!"]
+    },
+    {
+      "tag": "sports",
+      "patterns": ["Do you like sports?", "Tell me about football", "Who won the match?", "I love cricket"],
+      "responses": ["Sports are great for health and fun!", "I like all sports, especially the ones people are passionate about."]
+    },
+    {
+      "tag": "health",
+      "patterns": ["How to stay healthy?", "Give me health tips", "I want to be fit", "How do I lose weight?"],
+      "responses": ["Drink water, exercise, and sleep well 😴", "Eat balanced meals and stay active!"]
+    },
+    {
+      "tag": "programming",
+      "patterns": ["Do you know Python?", "Explain Java", "What is machine learning?", "Teach me coding"],
+      "responses": ["Yes! I love coding. Python is very beginner-friendly 🐍", "Java is powerful and used everywhere!", "Machine learning lets computers learn patterns from data."]
+    }
+  ]
+}
